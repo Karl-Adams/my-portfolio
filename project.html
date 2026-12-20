@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>my projects</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        .card {
+            background-color: #343a34;
+            width: 300px;
+            /*border thickness*/
+            border-width: 2px;
+            /*border style*/
+            border-style: solid;
+            /*border color*/
+            border-color: #202124;
+            border-radius: 10px;
+            padding: 30px;
+            margin: 0px ;
+            text-align: center;
+        }
+        .card:hover {
+            transform: translatey(-8px);
+            box-shadow: 0px 10px 25px rgba(143 , 170 , 143 , 0.25);
+        }
+        .card img {  
+            width: 100px;
+            height: 100px;
+            border: 1px solid #f9f9f9;
+            border-radius: 50%;
+            object-fit:cover;
+            box-shadow: 5px 5px 10px #f5f2ea;
+        }
+        .card h2 {
+            margin : 0px 0px 8px 0px;
+        }
+        .navbar a {
+           color: #f5f2ea;
+           background: none;
+           text-decoration: none;
+           padding: 17px;
+        }
+        .navbar {
+           background-color: #343a34;
+           display: flex;
+           justify-content: flex-end;
+           gap: 0;
+           font-size: 18px;
+           font-family:"poppins", sans-serif;
+           font-style: normal;
+           line-height: 2.0;
+           position: fixed;
+           top: 0;
+           width: 100%;
+           z-index: 1000;
+           padding-right: 10px ;
+        }
+        .card a {
+            text-decoration: none;
+            color: #f5f2ea;
+        }
+        .card button {
+            background-color: #f5f2ea;
+        }
+        .card button:hover {
+            background-color: #202124;
+        } 
+        .projects {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+            padding: 30px;
+            max-width: 1200px;
+            margin: auto;
+        }
+    </style>
+</head>
+<body style="background-color: #202124; padding-top: 60px; margin: 0; color: #f5f2ea;">
+    <nav class="navbar">
+        <a href="index.html">HOME</a>
+        <a href="about.html">ABOUT</a>
+        <a href="project.html">PROJECTS</a>
+        <a href="ob.html">OB</a>
+        <a href="contact.html">CONTACT</a>
+    </nav> 
+    <div class="projects">
+    <div class="card">
+        <img src="images/lloyd.jpg" alt="project 1">
+        <h2>Project 1</h2>
+        <p>web dev and design</p>
+        <p>building clean interfaces on the web</p>
+        <button ><a href="project.html">View Project</a></button>
+    </div>
+    <div class="card">
+        <img src="images/project.jpg" alt="project 2">
+        <h2>Project 2</h2>
+        <p>AI and machine learning</p>
+        <p>building intelligent systems that learn and adapt</p>
+        <button ><a href="project.html">View Project</a></button>
+    </div>
+    <div class="card">
+        <img src="images/square.jpg" alt="project 3">
+        <h2>Project 3</h2>
+        <p>AI and machine learning</p>
+        <p>building intelligent systems that learn and adapt</p>
+        <button ><a href="project.html">View Project</a></button>
+    </div> 
+    </div>
+</body>
+</html>

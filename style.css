@@ -1,0 +1,164 @@
+#welcome {
+    color: #f5f2ea;
+    text-align: flex-start;
+    padding: 20px;
+    font-size: 65px;
+}
+.navbar a {
+    color: #f5f2ea;
+    background: none;
+    text-decoration: none;
+    padding: 17px;
+}
+.navbar {
+    display: flex;
+    justify-content: flex-end;
+    gap: 0;
+    font-size: 18px;
+    font-family:"poppins", sans-serif;
+    font-style: normal;
+    line-height: 2.5;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    padding-right: 10px ;
+}
+@media (min-width: 601px){
+    .navbar {
+        background-color: #343a34;
+    }
+}
+.body {
+    background-color: #202124;
+    color: #f5f2ea;
+    margin: 0;
+    padding-top: 100px;
+}
+.motto {
+    font-size: 50px;
+    color: rgb(64, 110, 125);
+    text-align: flex-start;
+}
+.body h4 {
+    padding-left: 20px;
+    font-size: 20px;
+}
+.body p {
+    font-family: 'Inter', sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    color: #f5f2ea;
+    text-align: flex-start;
+    padding-left: 20px;
+}
+.body a {
+    color: #f5f2ea;
+    font-size: 18px;
+}
+.container {
+    /*background-image: url("images/nvda.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed; This makes the background image fixed when scrolling */
+    /*background-shorthand: url("images/nvda.jpg") no-repeat center center/cover fixed;*/
+    background: url("images/dec.jpg") no-repeat center center/cover fixed;
+    position: relative;
+    width: 100%;
+    height: 500px;
+    overflow: hidden;
+}
+
+.container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.container::after {
+    content:icon;
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+}
+.content {
+    position: absolute;
+    z-index: 2;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 85%;
+    text-align: flex-start;
+    color: #f5f2ea;
+}
+
+.content h1 {
+    font-size: 50px;
+}
+
+.content h2 {
+    font-size: 25px;
+}
+
+.content p {
+    font-size: 17px;
+    line-height: 1.6;
+}
+.feature-container {
+    display: flex;
+    gap: 25px;
+    width: 90%;
+    margin: 40px auto;
+    padding: 10px;
+}
+
+.card {
+    background-color: #343a34;
+    padding: 30px;
+    border: 1px solid #202124;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(143, 170, 143, 0.18);
+    transition: 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(143, 170, 143, 0.25);
+}
+.interests h2 {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.interests-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1100px;
+    margin: 30px auto;
+}
+
+.interest-card {
+    background-color: #343a34;
+    padding: 25px;
+    border: 1px solid #202124;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(143, 170, 143, 0.15);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.interest-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(143, 170, 143, 0.25);
+}
+
+.interest-card h3 {
+    color: #f5f2ea;
+    margin-bottom: 12px;
+}
+
+.interest-card p {
+    color: #d0d0c8;
+    line-height: 1.6;
+}
